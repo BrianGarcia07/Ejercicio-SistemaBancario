@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1749366212 source:c:\users\brian\onedrive\escritorio\programacion\protottipofinaltpcopilot\gotoxy.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	"gotoxy.h"
+
+1749593921 source:c:\users\brian\onedrive\escritorio\programacion\protottipofinaltpcopilot\main.c
+	"clientes.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"gotoxy.h"
+	<windows.h>
+
+1749366049 c:\users\brian\onedrive\escritorio\programacion\protottipofinaltpcopilot\clientes.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<windows.h>
+
+1749681562 source:c:\users\brian\onedrive\escritorio\programacion\protottipofinaltpcopilot\clientes.c
+	"clientes.h"
+
+1491399896 c:\users\brian\onedrive\escritorio\programacion\protottipofinaltpcopilot\gotoxy.h
+
